@@ -33,9 +33,9 @@ open class LibForegroundService (                            val activityClass: 
     
     protected open fun doOnStart(intent: Intent) {}
     
-    override fun onStartCommand(                                                  intent: Intent?,
-                                                                                   flags: Int,
-                                                                                 startId: Int,
+    override fun onStartCommand(                                                intent: Intent?,
+                                                                                 flags: Int,
+                                                                               startId: Int,
     ): Int {
         // region LOG
             dLog(TAG, "onStartCommand()")
@@ -64,14 +64,14 @@ open class LibForegroundService (                            val activityClass: 
         startForeground(foregroundID, notif)
         
         wakeLock = makeWakeLock(wakeLockTag)
-        wakeLock.acquire(wakeLockHours*60*60*1000L)
+        wakeLock.acquire(wakeLockHours * 60 * 60 * 1000L)
     }
     
     
-    private fun createNotification(                                          channelName: String,
-                                                                                   title: String,
-                                                                              contentTxt: String,
-                                                                                    icon: Int,
+    private fun createNotification(                                        channelName: String,
+                                                                                 title: String,
+                                                                            contentTxt: String,
+                                                                                  icon: Int,
     ): Notification {
         createNotifChannel(channelName)
         
@@ -79,15 +79,15 @@ open class LibForegroundService (                            val activityClass: 
         val pendingIntent = PendingIntent.getActivity(this, 0, notifIntent,  PendingIntent.FLAG_IMMUTABLE)
         
         return NotificationCompat.Builder(this, notifID)
-                .setContentTitle(title)
-                .setContentText(contentTxt)
-                .setSmallIcon(icon)
-                .setContentIntent(pendingIntent)
-                .setSilent(true)
-                .build()
+            .setContentTitle(title)
+            .setContentText(contentTxt)
+            .setSmallIcon(icon)
+            .setContentIntent(pendingIntent)
+            .setSilent(true)
+            .build()
     }
     
-    private fun createNotifChannel(                                          channelName: String
+    private fun createNotifChannel(                                        channelName: String
     ) {
         val notifChannel = NotificationChannel(notifID, channelName, NotificationManager.IMPORTANCE_DEFAULT)
         val manager = this.getSystemService(NotificationManager::class.java)
@@ -95,7 +95,7 @@ open class LibForegroundService (                            val activityClass: 
     }
     
     
-    private fun makeWakeLock(                                                wakeLockTag: String
+    private fun makeWakeLock(                                              wakeLockTag: String
     ): WakeLock {
         val powerManager = this.getSystemService(POWER_SERVICE) as PowerManager
         return powerManager.newWakeLock(PowerManager.PARTIAL_WAKE_LOCK, wakeLockTag)

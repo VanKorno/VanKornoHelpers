@@ -48,13 +48,13 @@ PlainCyan = 0xFF216C52
     public static final Integer[][]
 
 GlassColors = {
-    { GlassGrey,  GlassYellow, GlassAvocado, GlassGreenLight, GlassCyan,      GlassBlueDark, GlassPink,    GlassOrange },
-    { GlassBlack, GlassBrown,  GlassOlive,   GlassGreenDark,  GlassBlueLight, GlassViolet,   GlassMagenta, GlassRed }
+    { GlassGrey, GlassYellow, GlassAvocado, GlassGreenLight, GlassCyan, GlassBlueDark, GlassPink, GlassOrange },
+    { GlassBlack, GlassBrown, GlassOlive, GlassGreenDark, GlassBlueLight, GlassViolet, GlassMagenta, GlassRed }
 },
 
 PlainColors = {
-    { PlainGrey,  PlainYellow, PlainAvocado, PlainGreenLight, PlainCyan,      PlainBlueDark, PlainPink,    PlainOrange },
-    { PlainBlack, PlainBrown,  PlainOlive,   PlainGreenDark,  PlainBlueLight, PlainViolet,   PlainMagenta, PlainRed }
+    { PlainGrey, PlainYellow, PlainAvocado, PlainGreenLight, PlainCyan, PlainBlueDark, PlainPink, PlainOrange },
+    { PlainBlack, PlainBrown, PlainOlive, PlainGreenDark, PlainBlueLight, PlainViolet, PlainMagenta, PlainRed }
 }
 ;
 }

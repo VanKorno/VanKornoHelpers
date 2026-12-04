@@ -11,15 +11,6 @@ fun <T> ArrayList<T>.swapWithNext(idx: Int) = swapArrayListElements(this, idx, i
 fun <T> ArrayList<T>.swapWithPrev(idx: Int) = swapArrayListElements(this, idx, idx - 1)
 
 
-
-fun <T> List<T>.swapWithFirst(idx: Int): List<T> = swapListElements(this, idx, 0)
-fun <T> List<T>.swapWithLast(idx: Int): List<T> = swapListElements(this, idx, lastIndex)
-
-fun <T> ArrayList<T>.swapWithFirst(idx: Int) = swapArrayListElements(this, idx, 0)
-fun <T> ArrayList<T>.swapWithLast(idx: Int) = swapArrayListElements(this, idx, lastIndex)
-
-
-
 private fun <T> swapListElements(                                                   list: List<T>,
                                                                                     idx1: Int,
                                                                                     idx2: Int,
@@ -28,7 +19,7 @@ private fun <T> swapListElements(                                               
         // region LOG
         eLog(TAG, "swap(): index $idx1 or $idx2 out of bounds for list of size ${list.size}")
         // endregion
-        return list
+        return list //\/\/\/\/\/\
     }
     val mutable = list.toMutableList()
     mutable[idx1] = mutable.set(idx2, mutable[idx1])
@@ -43,7 +34,7 @@ private fun <T> swapArrayListElements(                                          
         // region LOG
         eLog(TAG, "swap(): index $idx1 or $idx2 out of bounds for list of size ${list.size}")
         // endregion
-        return
+        return //\/\/\/\/\/\
     }
     list[idx1] = list.set(idx2, list[idx1])
 }
@@ -57,9 +48,9 @@ fun <T> List<T>.moveToFirst(                                                    
         // region LOG
             eLog(TAG, "moveToFirst(): index $idx out of bounds for list of size $size")
         // endregion
-        return this
+        return this //\/\/\/\/\/\
     }
-    if (idx == 0) return this
+    if (idx == 0) return this //\/\/\/\/\/\
     val mutable = toMutableList()
     val item = mutable.removeAt(idx)
     mutable.add(0, item)
@@ -72,9 +63,9 @@ fun <T> List<T>.moveToLast(                                                     
         // region LOG
             eLog(TAG, "moveToLast(): index $idx out of bounds for list of size $size")
         // endregion
-        return this
+        return this //\/\/\/\/\/\
     }
-    if (idx == lastIndex) return this
+    if (idx == lastIndex) return this //\/\/\/\/\/\
     val mutable = toMutableList()
     val item = mutable.removeAt(idx)
     mutable.add(item)
@@ -90,7 +81,7 @@ fun <T> ArrayList<T>.moveToFirst(                                               
         // endregion
         return
     }
-    if (idx == 0) return
+    if (idx == 0) return //\/\/\/\/\/\
     val item = removeAt(idx)
     add(0, item)
 }
@@ -101,14 +92,9 @@ fun <T> ArrayList<T>.moveToLast(                                                
         // region LOG
             eLog(TAG, "moveToLast(): index $idx out of bounds for list of size ${this.size}")
         // endregion
-        return
+        return //\/\/\/\/\/\
     }
-    if (idx == lastIndex) return
+    if (idx == lastIndex) return //\/\/\/\/\/\
     val item = removeAt(idx)
     add(item)
 }
-
-
-
-
-

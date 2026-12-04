@@ -35,23 +35,4 @@ class ExtFunTest {
         assertEquals("z", list.nextOrFirst(1))
         assertEquals("x", list.nextOrFirst(2)) // loops back to first
     }
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
-    
 }

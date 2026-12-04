@@ -5,6 +5,7 @@ plugins {
 android {
     namespace = "com.vankorno.vkhelperapp"
     compileSdk = 37
+    compileSdkMinor = 1
     
     defaultConfig {
         applicationId = "com.vankorno.vkhelperapp"
