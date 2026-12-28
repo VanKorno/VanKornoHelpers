@@ -51,6 +51,7 @@ fun <T> List<T>.moveToFirst(                                                    
         return this //\/\/\/\/\/\
     }
     if (idx == 0) return this //\/\/\/\/\/\
+    
     val mutable = toMutableList()
     val item = mutable.removeAt(idx)
     mutable.add(0, item)
@@ -66,6 +67,7 @@ fun <T> List<T>.moveToLast(                                                     
         return this //\/\/\/\/\/\
     }
     if (idx == lastIndex) return this //\/\/\/\/\/\
+    
     val mutable = toMutableList()
     val item = mutable.removeAt(idx)
     mutable.add(item)

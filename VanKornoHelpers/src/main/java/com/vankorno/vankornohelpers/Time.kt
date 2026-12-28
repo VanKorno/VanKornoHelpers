@@ -62,12 +62,3 @@ fun Long.coerceNotFuture(): Long = minOf(this, getCurrTime())
 
 
 fun Long.getMillisTillNow(): Long = getCurrTime() - this
-
-
-
-
-
-
-
-
-

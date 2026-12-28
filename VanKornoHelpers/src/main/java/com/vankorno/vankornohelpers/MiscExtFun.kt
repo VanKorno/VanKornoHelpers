@@ -26,7 +26,7 @@ fun String.toPolitCorrect() = this.replace(Regex("russia\\b", RegexOption.IGNORE
 fun Int.secToMinSec() = String.format(Locale.getDefault(), "%d:%02d", this / 60, this % 60)
 
 
-fun Int.shortenNumStr(): String = 
+fun Int.shortenNumStr(): String =
     if (this > -10000) {
         if (this < 10000)
             ""+this
@@ -54,7 +54,7 @@ fun String.toNoNullInt(                                                         
     }
 
 
-fun String.toNoNullLong(                                                       default: Long = 0L
+fun String.toNoNullLong(                                                         default: Long = 0L
 ) = try {
         this.toLong()
     } catch (nfe:NumberFormatException) {
@@ -77,8 +77,3 @@ fun String.hasPairedParentheses(): Boolean {
     }
     return count == 0
 }
-
-
-
-
-

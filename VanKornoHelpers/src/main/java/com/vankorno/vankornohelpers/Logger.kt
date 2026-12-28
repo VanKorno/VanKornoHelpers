@@ -55,11 +55,3 @@ fun eLog(                                                                    tag
 
 
 fun lambdaError(lambdaName: String) = eLog("Empty lambda!", "$lambdaName should not be empty at this point, but it is.")
-
-
-
-
-
-
-
-

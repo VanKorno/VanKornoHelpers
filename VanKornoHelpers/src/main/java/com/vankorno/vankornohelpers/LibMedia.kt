@@ -7,10 +7,10 @@ class LibMedia {
     
     private var player: MediaPlayer? = null
     
-    fun playerStart(                                                             context: Context?,
-                                                                                   sound: Int,
+    fun playerStart(                                                           context: Context?,
+                                                                                 sound: Int,
     ) {
-        if (context == null)  return  //\/\/\/\/\/\
+        if (context == null) return //\/\/\/\/\/\
         
         if (player == null) {
             player = MediaPlayer.create(context.applicationContext, sound)

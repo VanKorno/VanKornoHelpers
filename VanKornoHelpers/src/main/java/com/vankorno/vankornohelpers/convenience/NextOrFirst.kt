@@ -1,6 +1,6 @@
 package com.vankorno.vankornohelpers.convenience
 
-fun Int.nextOrFirst(                                                  range: IntRange = 0..1
+fun Int.nextOrFirst(                                                     range: IntRange = 0..1
 ) = if (this >= range.first  &&  this < range.last)
         this + 1
     else

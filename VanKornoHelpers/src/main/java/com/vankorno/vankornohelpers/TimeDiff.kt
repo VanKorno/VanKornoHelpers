@@ -4,10 +4,8 @@ import com.vankorno.vankornohelpers.values.LibConstants.MillisInDay
 import com.vankorno.vankornohelpers.values.LibConstants.MillisInHour
 import java.time.temporal.ChronoUnit
 
-
-/**
- * Can return negative values.
- */
+/** Can return negative values.
+*/
 fun getDayDiff(                                                               fromMillis: Long,
                                                                                 toMillis: Long,
 ): Int {
@@ -15,9 +13,9 @@ fun getDayDiff(                                                               fr
     return (diff / MillisInDay).toInt()
 }
 
-/**
- * Doesn't return negative values.
- */
+
+/** Doesn't return negative values.
+*/
 fun getDaysTo(                                                                fromMillis: Long,
                                                                                 toMillis: Long,
 ): Int {
@@ -33,9 +31,8 @@ fun getDaysTo(                                                                fr
 fun Long.getDaysTillNow(): Int = getDaysTo(this, getCurrTime())
 
 
-/**
- * Can return negative values.
- */
+/** Can return negative values.
+*/
 fun getHourDiff(                                                              fromMillis: Long,
                                                                                 toMillis: Long,
 ): Int {
@@ -43,9 +40,8 @@ fun getHourDiff(                                                              fr
     return (diff / MillisInHour).toInt()
 }
 
-/**
- * Doesn't return negative values.
- */
+/** Doesn't return negative values.
+*/
 fun getHoursTo(                                                               fromMillis: Long,
                                                                                 toMillis: Long,
 ): Int {
@@ -71,5 +67,3 @@ fun getCalendarDayDiff(                                                       fr
     val to = toMillis.toLocalDateTime().toLocalDate()
     return ChronoUnit.DAYS.between(from, to).toInt()
 }
-
-

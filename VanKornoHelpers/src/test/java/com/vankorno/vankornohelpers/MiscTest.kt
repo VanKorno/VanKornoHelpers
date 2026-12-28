@@ -7,11 +7,11 @@ class MiscTest {
     
     @Test
     fun `getTime24 returns correct zero time`() {
-        assertEquals("0:00", LibMisc().getTime24(0, 0))
+        assertEquals("0:00", getTime24(0, 0))
     }
     @Test
     fun `getTime24 returns correct 12+ time`() {
-        assertEquals("13:45", LibMisc().getTime24(13, 45))
+        assertEquals("13:45", getTime24(13, 45))
     }
     
     

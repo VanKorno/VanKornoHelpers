@@ -1,6 +1,6 @@
 package com.vankorno.vankornohelpers.values
 
-import com.vankorno.vankornohelpers.LibMisc
+import com.vankorno.vankornohelpers.isInstrumentedTestRun
 
 object LibGlobals {
     @Volatile var actRunning = false
@@ -18,7 +18,7 @@ object LibGlobals {
     @Volatile var debugBuild = false
     
     @Volatile
-    var androidTestsRun: Boolean = LibMisc().isInstrumentedTestRun()
+    var androidTestsRun: Boolean = isInstrumentedTestRun()
     
     val testsRun: Boolean by lazy {
         androidTestsRun || try { // Checks if JUnit is present on the runtime classpath, regardless of which thread calls it

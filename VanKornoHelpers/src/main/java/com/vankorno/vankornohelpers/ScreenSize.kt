@@ -56,10 +56,3 @@ fun getUsableScreenSizePx(                                                      
         SizeWH(displayMetrics.widthPixels, displayMetrics.heightPixels)
     }
 }
-
-
-
-
-
-
-

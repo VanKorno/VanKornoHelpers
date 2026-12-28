@@ -21,8 +21,8 @@ class LibSoundPool(                                         context: Context,
     }
     
     
-    fun playSound(                                                                 sound: Int,
-                                                                                 context: Context,
+    fun playSound(                                                               sound: Int,
+                                                                               context: Context,
     ) {
         val soundId = soundMap[sound]
         
