@@ -1,6 +1,7 @@
 package com.vankorno.vankornohelpers
 
 import junit.framework.TestCase.assertEquals
+import org.junit.Assert
 import org.junit.Test
 
 class MiscTest {
@@ -26,6 +27,15 @@ class MiscTest {
     @Test
     fun `toMinSec returns correct partial minutes`() {
         assertEquals("2:03", 123.secToMinSec())
+    }
+    
+    @Test
+    fun `secToHourMinSec formats correctly under and over one hour`() {
+        Assert.assertEquals("0:00", 0.secToHourMinSec())
+        Assert.assertEquals("0:45", 45.secToHourMinSec())
+        Assert.assertEquals("59:59", 3599.secToHourMinSec())
+        Assert.assertEquals("1:00:00", 3600.secToHourMinSec())
+        Assert.assertEquals("1:05:03", 3903.secToHourMinSec())
     }
     
     

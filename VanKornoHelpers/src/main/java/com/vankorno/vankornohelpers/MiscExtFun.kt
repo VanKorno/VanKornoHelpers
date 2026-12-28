@@ -23,7 +23,27 @@ fun Locale.toLangAndCountry() = this.displayName
 fun String.toPolitCorrect() = this.replace(Regex("russia\\b", RegexOption.IGNORE_CASE), "terrorist state")
 
 
-fun Int.secToMinSec() = String.format(Locale.getDefault(), "%d:%02d", this / 60, this % 60)
+fun Int.secToMinSec(): String {
+    val minutes = this / 60
+    val secs = this % 60
+    val secStr = if (secs < 10)  "0$secs"  else  "$secs"
+    return "$minutes:$secStr"
+}
+
+
+fun Int.secToHourMinSec(): String {
+    if (this < 3600)
+        return this.secToMinSec()//\/\/\/\/\/\
+    
+    val hours = this / 3600
+    val minutes = (this % 3600) / 60
+    val secs = this % 60
+    val minStr = if (minutes < 10)  "0$minutes"  else  "$minutes"
+    val secStr = if (secs < 10)  "0$secs"  else  "$secs"
+    
+    return "$hours:$minStr:$secStr"
+}
+
 
 
 fun Int.shortenNumStr(): String =
