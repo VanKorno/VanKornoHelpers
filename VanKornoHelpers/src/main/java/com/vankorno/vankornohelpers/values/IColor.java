@@ -6,15 +6,6 @@ Transparent=0x00000000,
 White=0xFFFFFFFF, WhiteTransp=0x80FFFFFF, WhiteText = 0xFFECECEC,
 BtnColor=0xFFE6E6E6,
 
-Background = 0xFF151515,
-Surface = 0xFF2F2F2F,
-TextField = 0xFF353535,
-TextFieldDark = 0xFF2A2A2A,
-BlackSurfDisabled = 0x4D000000,
-BlackSurfBorder = 0xFF5A5A5A,
-BlackSurfBorderDisabled = 0x1AFFFFFF,
-
-
         // G L A S S
 GlassGrey = 0x4DE6E6E6,
 GlassBlack = 0x8C000000,
@@ -50,7 +41,15 @@ Yellow = 0xFF6C5D1C,
 Orange = 0xFFAD5808,
 //OldOrange = 0xFF6C2F20,
 Avocado = 0xFF656C21,
-Cyan = 0xFF216C52
+Cyan = 0xFF216C52,
+
+Background = 0xFF151515,
+Surface = 0xFF2F2F2F,
+TextField = 0xFF353535,
+TextFieldDark = 0xFF2A2A2A,
+BlackSurfDisabled = 0x4D000000,
+BlackSurfBorder = Grey,
+BlackSurfBorderDisabled = 0x1AFFFFFF
 
 ;
     
